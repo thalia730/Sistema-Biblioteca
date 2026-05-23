@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <title>Sistema Biblioteca</title>
+    <meta charset="UTF-8">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Cadastro Livros</h1>
+    <div class="container">
+
+        <div class="card">
+            <h2>Livros</h2>
+            <input type="text" id="titulo" placeholder="Título">
+            <input type="text" id="autor" placeholder="autor">
+            <button id="btnAdicionarLivro">Adicionar Livro</button>
+            <h2>Lista de livros</h2>
+            <ul id="listaLivros"></ul>
+        </div>
+
+        <div class="card">
+            <h2>Usuarios</h2>
+            <input type="text" id="nome" placeholder="Nome">
+            <input type="text" id="cpf" placeholder="CPF">
+            <button id="btnAdicionarUsuario">Adicionar Usuario</button>
+            <h2>Lista de Usuarios</h2>
+            <ul id="listaUsuarios"></ul>
+        </div>
+
+        <div class="card">
+            <h2>Emprestimos</h2>
+            <select id="selectLivro">
+                <option value="">Selecione um livro</option>
+            </select>
+
+            <select id="selectUsuario">
+                <option value="">Selecione um usuario</option>
+            </select>
+            <button id="btnEmprestar">Emprestar</button>
+            <ul id="listaEmprestimos"></ul>
+        </div>
+
+    </div>
+
+</body>
+<script type="module" src="./script.js"></script>
+
+</html>
